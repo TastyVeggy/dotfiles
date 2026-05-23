@@ -1,6 +1,5 @@
 export ZDOTDIR="$HOME/.config/zsh"
 export ZSH_CACHE_DIR="$HOME/.cache/zsh"
-export ZSH_CACHE_DIR="$HOME/.cache/zsh"
 export XAUTHORITY="$HOME/.cache/Xauthority"
 export WGETRC="$HOME/.config/wget/wgetrc"
 export GNUPGHOME="$HOME/.local/share/gnupg"
@@ -12,7 +11,6 @@ export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/ssh-agent.socket"
 
 # Programming languages
 # javascript
-export NVM_DIR="$HOME/.local/share/nvm"
 export NPM_CONFIG_USERCONFIG="$HOME/.config/npm/npmrc"
 
 # opam

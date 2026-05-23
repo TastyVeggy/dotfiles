@@ -1,12 +1,15 @@
-# node
-function load_nvm() {
-    unset -f nvm node npm npx
-    
-    [ -s "/usr/share/nvm/init-nvm.sh" ] && source "/usr/share/nvm/init-nvm.sh"
-}
-for cmd in nvm node npm npx yarn; do
-  eval "function $cmd() { load_nvm; $cmd \"\$@\"; }"
-done
+# javascript
+eval "$(fnm env --use-on-cd)"
+
+# old nvm stuff
+# function load_nvm() {
+#     unset -f nvm node npm npx
+#     
+#     [ -s "/usr/share/nvm/init-nvm.sh" ] && source "/usr/share/nvm/init-nvm.sh"
+# }
+# for cmd in nvm node npm npx yarn; do
+#   eval "function $cmd() { load_nvm; $cmd \"\$@\"; }"
+# done
 
 # opam
 eval $(opam env)

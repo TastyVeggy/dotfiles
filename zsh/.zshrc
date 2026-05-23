@@ -21,7 +21,9 @@ SAVEHIST=1000
 source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 
 # distrobox stuff. MUST BE LAST CUZ HOME IS CHANGED
-CONTAINER_DIR="$ZSH_DIR/containers"
+CONTAINER_DIR="$ZDOTDIR/containers"
 if [[ -d "$CONTAINER_DIR" && -n "$CONTAINER_ID" ]]; then
-    source_if "$CONTAINER_DIR/$CONTAINER_ID"
+    source_if "$CONTAINER_DIR/$CONTAINER_ID.zsh"
 fi
+
+[ -f ~/.fzf.zsh ] && source ~/.fzf.zsh

@@ -230,7 +230,6 @@ client.placeholder      #12121F #12121F #D4D7FF #12121F   #222236
 
 client.background       #12121F
 
-# exec --no-startup-id "export PATH=$PATH:$HOME/.config/bin"
 #border
 default_border pixel 3
 

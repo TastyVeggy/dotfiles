@@ -212,7 +212,7 @@ Exec = /usr/bin/rsync -a --delete /boot /.bootbackup
 
 ---
 
-## 5. Packages
+## Packages
 
 ```bash
 sudo pacman -S \
@@ -224,8 +224,8 @@ sudo pacman -S \
   zsh zsh-syntax-highlighting \
   blueman \
   pavucontrol \
-  unzip zip \
-  cmake \
+  unzip zip 7zip \
+  cmake ninja \
   maim xdotool xclip \
   fzf fd \
   noto-fonts noto-fonts-emoji noto-fonts-extra noto-fonts-cjk \
@@ -233,7 +233,7 @@ sudo pacman -S \
   feh \
   picom \
   python \
-  nvm \
+  fnm \
   polybar \
   python-pynvim \
   ripgrep \
@@ -244,10 +244,13 @@ sudo pacman -S \
   tmux \
   htop \
   sof-firmware alsa-firmware \
-  inetutils \
+  inetutils usbutils \
   redshift \
   rnote \
-  fcitx5-im fcitx5-chinese-addons
+  fcitx5-im fcitx5-chinese-addons \
+  docker \
+  libxcrypt-compat \
+  screen 
 ```
 ---
 
@@ -278,12 +281,13 @@ Clone dotfiles to replace `.config`, then run `link.sh` to set up symlinks.
 ## JavaScript / Node
 
 ```bash
-nvm install --lts
+fnm use lts/latest
+fnm default lts/latest
 npm install -g yarn
 ```
 
 ### Configuration
-- Set nvm directory: `$NVM_DIR`
+- Add `eval "$(fnm env --use-on-cd)"` (Currently done already in `zsh/languages.zsh`)
 - Set npm config location: `$NPM_CONFIG_USERCONFIG`
 - In the `.npmrc` file, configure `prefix` and `cache`
 
@@ -300,7 +304,7 @@ sudo make install
 
 ---
 
-## 9. NVIDIA
+## NVIDIA
 
 ```bash
 sudo pacman -S nvidia-utils nvidia-settings nvidia-open
@@ -400,7 +404,7 @@ opam init -y
 
 ---
 
-## 14. Vivado (via Distrobox)
+## Vivado (via Distrobox)
 
 ```bash
 sudo pacman -S distrobox podman
@@ -443,6 +447,15 @@ sudo usermod -aG docker $USER
 ```
 
 > Log out and back in for the group change to take effect.
+
+---
+
+## Pdf editing
+```bash
+docker run -d \
+    -p 8080:8080 --name pdf \
+    docker.stirlingpdf.com/stirlingtools/stirling-pdf
+```
 
 ---
 
@@ -491,4 +504,5 @@ Edit `~/.config/redshift.conf` and set your latitude/longitude.
 ```bash
 sudo systemctl disable NetworkManager-wait-online.service
 ```
+
 

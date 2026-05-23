@@ -41,13 +41,16 @@ return {
             })
             vim.lsp.enable("ocamllsp")
 
+            vim.lsp.config('clangd', {
+                cmd = { 'clangd', '--fallback-style=Google' },
+                filetypes = { 'c', 'cpp', 'objc', 'objcpp', 'cuda', 'proto' },
+            })
+
             vim.filetype.add({
                 extension = {
                     pl = "prolog",
                 },
             })
-
-
 
             lsp_zero.set_sign_icons({
                 error = "✘",
