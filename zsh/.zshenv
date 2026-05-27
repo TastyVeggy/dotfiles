@@ -30,6 +30,12 @@ export TEXMFVAR="$HOME/.cache/texlive/texmf-var"
 # python
 export PYTHONSTARTUP="$HOME/.config/python/pythonrc.py"
 
+# rust
+export CARGO_HOME="$HOME/.local/share/cargo"
+export RUSTUP_HOME="$HOME/.local/share/rustup"
+. "/home/veggy/.local/share/cargo/env"
+
+
 # Input language
 export GTK_IM_MODULE=fcitx
 export QT_IM_MODULE=fcitx

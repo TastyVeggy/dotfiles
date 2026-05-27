@@ -46,6 +46,16 @@ return {
                 filetypes = { 'c', 'cpp', 'objc', 'objcpp', 'cuda', 'proto' },
             })
 
+            vim.lsp.config('rust_analyzer', {
+                settings = {
+                    ["rust-analyzer"] = {
+                        checkOnSave = {
+                            command = "clippy",
+                        },
+                    },
+                },
+            })
+
             vim.filetype.add({
                 extension = {
                     pl = "prolog",

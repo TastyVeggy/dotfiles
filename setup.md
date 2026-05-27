@@ -404,6 +404,18 @@ opam init -y
 
 ---
 
+## Rust
+```bash
+curl --proto '=https' --tlsv1.2 https://sh.rustup.rs -sSf | sh
+```
+
+> Configure `$RUSTUP_HOME` and `CARGO_HOME` to `~/.local/share` first.
+
+### Lsp setup 
+Install rust-analyzer via mason, then to add clippy: `rustup component add clippy`
+
+---
+
 ## Vivado (via Distrobox)
 
 ```bash

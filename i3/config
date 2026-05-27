@@ -5,7 +5,7 @@
 #
 # Please see https://i3wm.org/docs/userguide.html for a complete reference!
 
-set $mod Mod4
+set $mod mod1
 
 # gaps
 for_window [class=".*"] border pixel 2
@@ -34,7 +34,7 @@ exec --no-startup-id xss-lock --transfer-sleep-lock -- betterlockscreen -l dim
 
 # NetworkManager is the most popular way to manage wireless networks on Linux,
 # and nm-applet is a desktop environment-independent system tray GUI for it.
-exec --no-startup-id nm-applet
+# exec --no-startup-id nm-applet
 
 # Use pactl to adjust volume in PulseAudio.
 set $refresh_i3status killall -SIGUSR1 i3status
@@ -57,7 +57,7 @@ tiling_drag modifier titlebar
 # start a terminal
 bindsym $mod+Return exec kitty
 # backup
-bindsym Alt+t exec kitty 
+# bindsym Alt+t exec kitty 
 
 
 
@@ -68,14 +68,13 @@ bindsym $mod+q kill
 # bindsym $mod+d exec --no-startup-id dmenu_run
 # A more modern dmenu replacement is rofi:
 # bindsym $mod+d exec "rofi -modi drun,run -show drun"
-# bindsym $mod+d exec "pkill -x rofi || /home/veggy/dev/hyprdots/Configs/.local/share/bin/rofilaunch.sh d"
 # There also is i3-dmenu-desktop which only displays applications shipping a
 # .desktop file. It is a wrapper around dmenu, so you need that installed.
 # bindcode $mod+40 exec --no-startup-id i3-dmenu-desktop
-bindsym mod1+e exec firefox
-bindsym mod1+w exec rnote
+bindsym $mod+w exec firefox
+bindsym $mod+n exec rnote
 
-bindsym mod1+f exec thunar
+bindsym $mod+e exec thunar
 # change focus
 bindsym $mod+h focus left
 bindsym $mod+j focus down
@@ -112,7 +111,7 @@ bindsym $mod+f fullscreen toggle
 # change container layout (stacked, tabbed, toggle split)
 # bindsym $mod+s layout stacking
 # bindsym $mod+w layout tabbed
-bindsym $mod+e layout toggle split
+# bindsym $mod+e layout toggle split
 
 # toggle tiling / floating
 bindsym $mod+Shift+space floating toggle
@@ -239,12 +238,12 @@ exec_always --no-startup-id $HOME/.config/polybar/launch.sh
 exec --no-startup-id fcitx5 -d
 
 # screenshot
-bindsym $mod+Shift+s exec --no-startup-id sh -c 'mkdir -p $HOME/Pictures/Screenshots && maim -s -o "$HOME/Pictures/Screenshots/$(date +%Y-%m-%d_%H-%M-%S).png"'
+bindsym Mod4+Shift+s exec --no-startup-id sh -c 'mkdir -p $HOME/Pictures/Screenshots && maim -s -o "$HOME/Pictures/Screenshots/$(date +%Y-%m-%d_%H-%M-%S).png"'
 
-bindsym $mod+Shift+Mod1+s exec maim -s -o | xclip -selection clipboard -t image/png -i
+bindsym Mod4+Shift+Mod1+s exec maim -s -o | xclip -selection clipboard -t image/png -i
 
-bindsym $mod+Shift+w exec maim_active_window
-bindsym $mod+Shift+Mod1+w exec maim_active_window_clipboard
+bindsym Mod4+Shift+w exec maim_active_window
+bindsym Mod4+Shift+Mod1+w exec maim_active_window_clipboard
 
 # xp pen tablet driver
 exec --no-startup-id "/usr/lib/pentablet/PenTablet"
