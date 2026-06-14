@@ -19,3 +19,4 @@ alias ...............='cd ../../../../../../../../../../../../../..'
 
 alias -g copy='xclip -selection clipboard'
 
+alias reset_time='sudo timedatectl set-ntp 0 && sudo timedatectl set-ntp 1'

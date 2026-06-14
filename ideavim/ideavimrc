@@ -1,0 +1,70 @@
+" .ideavimrc is a configuration file for IdeaVim plugin. It uses
+"   the same commands as the original .vimrc configuration.
+" You can find a list of commands here: https://jb.gg/h38q75
+" Find more examples here: https://jb.gg/share-ideavimrc
+
+
+"" -- Suggested options --
+" Show a few lines of context around the cursor. Note that this makes the
+" text scroll if you mouse-click near the start or end of the window.
+set scrolloff=5
+
+" Do incremental searching.
+set incsearch
+
+" Don't use Ex mode, use Q for formatting.
+map Q gq
+
+
+" Search Behavior
+set hlsearch
+set incsearch
+set ignorecase
+set smartcase
+
+" UI and Scrolling
+set scrolloff=10
+set wrap
+
+" Line Numbers
+set relativenumber
+set number
+
+" Clipboard & Mouse Sync (Matches typical Neovim behavior)
+set clipboard+=unnamedplus
+" --- Enable IdeaVim plugins https://jb.gg/ideavim-plugins
+
+" Highlight copied text
+Plug 'machakann/vim-highlightedyank'
+" Commentary plugin
+Plug 'tpope/vim-commentary'
+
+
+"" -- Map IDE actions to IdeaVim -- https://jb.gg/abva4t
+"" Map \r to the Reformat Code action
+"map \r <Action>(ReformatCode)
+" Set leader key to Space (adjust if you use a different leader)
+let mapleader=" "
+
+nnoremap <leader>pg :action FindInPath<CR>
+nnoremap <leader>pb :action Switcher<CR>
+nnoremap <leader>pf :action GotoFile<CR>
+nnoremap <leader>ps :action SearchEverywhere<CR>
+nnoremap gr         :action FindUsages<CR>
+nnoremap <leader>pv :action ActivateProjectToolWindow<CR>
+nnoremap <leader>e  :action ShowErrorDescription<CR>
+nnoremap <leader>ej :action GotoNextError<CR>
+nnoremap <leader>ek :action GotoPrevError<CR>
+
+"" Map <leader>d to start debug
+nmap <leader>dl <Action>(Debug)
+nmap <leader>b <Action>(ToggleLineBreakpoint)
+nmap <leader>dc <Action>(RunToCursor)
+nmap <leader>? <Action>(QuickEvaluateExpression)
+nmap <leader>di <Action>(StepInto)
+nmap <leader>do <Action>(StepOut)
+nmap <leader>dj <Action>(StepOver)
+nmap <leader>dh <Action>(Debugger.ResetFrame)
+nmap <leader>dr <Action>(Rerun)
+nmap <leader>dq <Action>(Stop)
+nmap <leader>du <Action>(ActivateDebugToolWindow)

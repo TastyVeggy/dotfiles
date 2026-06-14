@@ -252,6 +252,7 @@ sudo pacman -S \
   libxcrypt-compat \
   screen 
 ```
+
 ---
 
 ## Configuration
@@ -290,6 +291,7 @@ npm install -g yarn
 - Add `eval "$(fnm env --use-on-cd)"` (Currently done already in `zsh/languages.zsh`)
 - Set npm config location: `$NPM_CONFIG_USERCONFIG`
 - In the `.npmrc` file, configure `prefix` and `cache`
+
 
 ---
 
@@ -412,7 +414,17 @@ curl --proto '=https' --tlsv1.2 https://sh.rustup.rs -sSf | sh
 > Configure `$RUSTUP_HOME` and `CARGO_HOME` to `~/.local/share` first.
 
 ### Lsp setup 
-Install rust-analyzer via mason, then to add clippy: `rustup component add clippy`
+Install rust-analyzer via mason, then to add clippy: `rustup component add clippy` and then configure rust-analyzer 
+
+---
+
+## Conan
+```bash
+yay conan
+```
+
+### Configuration
+ - Edit settings.yml and add the version if complain about compiler version
 
 ---
 

@@ -27,8 +27,8 @@ return {
 
             vim.keymap.set("n", "<leader>dl", dap.continue)
             vim.keymap.set("n", "<leader>di", dap.step_into)
-            vim.keymap.set("n", "<leader>do", dap.step_over)
-            vim.keymap.set("n", "<leader>d0", dap.step_out)
+            vim.keymap.set("n", "<leader>do", dap.step_out)
+            vim.keymap.set("n", "<leader>dj", dap.step_over)
             vim.keymap.set("n", "<leader>dh", dap.step_back)
             vim.keymap.set("n", "<leader>dr", dap.restart)
 

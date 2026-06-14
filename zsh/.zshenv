@@ -16,6 +16,10 @@ export NPM_CONFIG_USERCONFIG="$HOME/.config/npm/npmrc"
 # opam
 export OPAMROOT="$HOME/.local/share/opam"
 
+
+#conan
+export CONAN_HOME="$HOME/.config/conan2"
+
 # cuda
 export CUDA_HOME=/opt/cuda
 export CUDA_PATH=/opt/cuda
@@ -34,6 +38,7 @@ export PYTHONSTARTUP="$HOME/.config/python/pythonrc.py"
 export CARGO_HOME="$HOME/.local/share/cargo"
 export RUSTUP_HOME="$HOME/.local/share/rustup"
 . "/home/veggy/.local/share/cargo/env"
+
 
 
 # Input language
